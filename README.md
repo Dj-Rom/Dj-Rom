@@ -9,8 +9,8 @@ Back in the day, my friends and I were running network cables across rooftops an
 ## 🎓 Education
 
 - 🎓 **Technik Programista — Diploma obtained** *(Poland)*
-  - 📜 **INF.03** — Creation and Administration of Websites, Web Applications & Databases — **92%**
-  - 📜 **INF.04** — Designing, Programming & Testing Applications — **Passed**
+  - 📜 **INF.03** — Creation and Administration of Websites, Web Applications & Databases
+  - 📜 **INF.04** — Designing, Programming & Testing Applications
 - 🏛️ **BATU Minsk** — Economist-Organizer *(graduated 2017)*
 
 ---
@@ -131,5 +131,5 @@ Worked in a real dev team with real tasks, code reviews, and deadlines.
 ## 💬 Let's connect
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://pl.linkedin.com/in/aleh-kapusta)
-[![Telegram](https://img.shields.io/badge/-Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/DjRomPoland)
+[![Telegram](https://img.shields.io/badge/-Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/AlehMinskPoznan)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Dj-Rom)
